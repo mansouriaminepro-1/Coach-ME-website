@@ -8,7 +8,7 @@ const BooksSection: React.FC = () => {
             title: "دليلك الشامل للعلاج النفسي",
             subtitle: "الكتاب 1: التمهيد",
             description: "لكل من تعب من تكرار نفس الألم والأفكار والسلوك. لكل من أراد مساعدة الناس بمنهجية علمية مجربة. هذا الكتاب هو بوابتك لفهم أعماق النفس البشرية.",
-            image: "https://www.psy3book.com/cdn/shop/files/PSY3_140x210mm.png?v=1765640648&width=713",
+            image: "/book-1.jpg",
             link: "https://www.psy3book.com/products/psy3-book1-ar",
             rotation: "-rotate-2",
         },
@@ -17,7 +17,7 @@ const BooksSection: React.FC = () => {
             title: "دليلك الشامل للعلاج النفسي",
             subtitle: "الكتاب 2: الحزن والغضب والتوتر",
             description: "من حزنه أعمق من فرحه وغضبه أسرع من هدوئه. كل شعور مؤلم هو رسالة... وهذا الكتاب دليلك لفهمها وتجاوزها. خطوات عملية للتعامل مع المشاعر الصعبة.",
-            image: "https://www.psy3book.com/cdn/shop/files/PSY3_ar_livre2_140x210mm.png?v=1761745733&width=713",
+            image: "/book-2.jpg",
             link: "https://www.psy3book.com/products/psy3-book2-ar",
             rotation: "rotate-2",
         }
