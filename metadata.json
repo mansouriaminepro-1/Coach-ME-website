@@ -1,0 +1,5 @@
+{
+  "name": "CoachMe Replica",
+  "description": "A pixel-perfect replica of the CoachMe header and hero section using Tailwind CSS and React.",
+  "requestFramePermissions": []
+}
